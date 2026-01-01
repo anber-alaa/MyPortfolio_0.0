@@ -1,8 +1,8 @@
+import React , {Suspense , lazy } from 'react';
 import '@fortawesome/fontawesome-free';
 import Home from './Pages/Home/Home';
 import { useEffect, useState } from 'react';
 import Loading from './Pages/Loading/Loading';
-import Footer from './Components/Footer/Footer';
 import About from './Pages/About/About';
 import TechStack from './Components/TechStack/TechStack';
 import Contact from './Pages/Contact/Contact';
@@ -29,6 +29,8 @@ let routes = createBrowserRouter([
   },
 ]);
 
+const Projects = lazy(() => import('./Pages/MyWorks/MyWorks'));
+
 function App() {
   const [loading, setLoading] = useState(true);
 
@@ -50,7 +52,9 @@ function App() {
 
   return (
     <>
+    <Suspense fallback={<div className="w-screen h-screen flex justify-center items-center bg-black"><Loading /></div>}>
       <RouterProvider router={routes} />
+    </Suspense>
     </>
   )
   

@@ -72,6 +72,7 @@ export const AnimatedProjects = ({
                   <img
                     src={project.src}
                     alt={project.name}
+                    loading="lazy"
                     width={500}
                     height={500}
                     draggable={false}

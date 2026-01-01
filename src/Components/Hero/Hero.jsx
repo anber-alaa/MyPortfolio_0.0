@@ -12,7 +12,7 @@ export default function Hero() {
     <section ref={heroRef} className='min-h-full pt-30 md:pt-10 px-10 md:mb-20'>
         <div className='flex flex-col justify-center items-center gap-5 mb-10'>
             <div className='profile-img rounded-full hover:shadow-2xl hover:shadow-mainColor glow-circle'>
-                <img src={profile} className='rounded-full w-32 h-32 sm:w-36 sm:h-36 md:w-40 md:h-40' alt="cat" />
+                <img src={profile} loading='lazy' className='rounded-full w-32 h-32 sm:w-36 sm:h-36 md:w-40 md:h-40' alt="cat" />
             </div>
             <div className='text-center'>
                 <h1 className='hero-text text-xl sm:text-2xl mb-3'>
